@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#EEEAE0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>CAS2250 기말 대비</title>
+    <script>
+      // Apply the saved theme and text size before first paint.
+      (function () {
+        try {
+          var s = (JSON.parse(localStorage.getItem('cas2250.study.v1') || '{}') || {}).settings || {};
+          var t = s.theme || 'system';
+          if (t === 'system') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = t;
+          if (s.textSize === 'large') document.documentElement.dataset.text = 'large';
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DBPdEz8J.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-rWPasECA.js">
+    <link rel="modulepreload" crossorigin href="./assets/bank-BGWgTuuc.js">
+    <link rel="stylesheet" crossorigin href="./assets/vendor-D2ZwABPt.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-J2C5JkAj.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
